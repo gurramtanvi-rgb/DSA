@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/gurramtanvi-rgb/DSA/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/gurramtanvi-rgb/DSA/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/gurramtanvi-rgb/DSA/tree/master/0367-valid-perfect-square) |
+| [0412-fizz-buzz](https://github.com/gurramtanvi-rgb/DSA/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/gurramtanvi-rgb/DSA/tree/master/0523-continuous-subarray-sum) |
 ## Pigeonhole Principle
 |  |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/gurramtanvi-rgb/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/gurramtanvi-rgb/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/gurramtanvi-rgb/DSA/tree/master/0383-ransom-note) |
+| [0412-fizz-buzz](https://github.com/gurramtanvi-rgb/DSA/tree/master/0412-fizz-buzz) |
 | [0647-palindromic-substrings](https://github.com/gurramtanvi-rgb/DSA/tree/master/0647-palindromic-substrings) |
 | [0680-valid-palindrome-ii](https://github.com/gurramtanvi-rgb/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/gurramtanvi-rgb/DSA/tree/master/0844-backspace-string-compare) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/gurramtanvi-rgb/DSA/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/gurramtanvi-rgb/DSA/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/gurramtanvi-rgb/DSA/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/gurramtanvi-rgb/DSA/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/gurramtanvi-rgb/DSA/tree/master/0844-backspace-string-compare) |
 | [1441-build-an-array-with-stack-operations](https://github.com/gurramtanvi-rgb/DSA/tree/master/1441-build-an-array-with-stack-operations) |
