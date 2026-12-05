@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/gurramtanvi-rgb/DSA/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/gurramtanvi-rgb/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/gurramtanvi-rgb/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1323-maximum-69-number](https://github.com/gurramtanvi-rgb/DSA/tree/master/1323-maximum-69-number) |
 ## Sliding Window
 |  |
 | ------- |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/gurramtanvi-rgb/DSA/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/gurramtanvi-rgb/DSA/tree/master/0412-fizz-buzz) |
 | [0523-continuous-subarray-sum](https://github.com/gurramtanvi-rgb/DSA/tree/master/0523-continuous-subarray-sum) |
+| [1323-maximum-69-number](https://github.com/gurramtanvi-rgb/DSA/tree/master/1323-maximum-69-number) |
 ## Pigeonhole Principle
 |  |
 | ------- |
