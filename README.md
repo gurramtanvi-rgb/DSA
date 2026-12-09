@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/gurramtanvi-rgb/DSA/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/gurramtanvi-rgb/DSA/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/gurramtanvi-rgb/DSA/tree/master/0412-fizz-buzz) |
+| [0507-perfect-number](https://github.com/gurramtanvi-rgb/DSA/tree/master/0507-perfect-number) |
 | [0523-continuous-subarray-sum](https://github.com/gurramtanvi-rgb/DSA/tree/master/0523-continuous-subarray-sum) |
 | [1323-maximum-69-number](https://github.com/gurramtanvi-rgb/DSA/tree/master/1323-maximum-69-number) |
 ## Pigeonhole Principle
