@@ -1,19 +1,19 @@
 class Solution {
     public void reverseString(char[] s) {
 
-        int l = 0;
-        int r = s.length - 1;
+       int len = s.length;
+       int l = 0;
+       int r = len - 1;
 
-        while (l < r) {
+       while(l<r){
 
-            char temp = s[l];
+        char temp = s[l] ;
+        s[l] = s[r];
+        s[r] = temp;
 
-            s[l] = s[r];
+        l++;
+        r--;
 
-            s[r] = temp;
-
-            l++;
-            r--;
-        }
+       }
     }
 }
