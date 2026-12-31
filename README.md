@@ -280,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/gurramtanvi-rgb/DSA/tree/master/0523-continuous-subarray-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gurramtanvi-rgb/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/gurramtanvi-rgb/DSA/tree/master/1323-maximum-69-number) |
+| [2806-account-balance-after-rounded-purchase](https://github.com/gurramtanvi-rgb/DSA/tree/master/2806-account-balance-after-rounded-purchase) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/gurramtanvi-rgb/DSA/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Pigeonhole Principle
 |  |
