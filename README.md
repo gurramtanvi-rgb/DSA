@@ -284,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/gurramtanvi-rgb/DSA/tree/master/1323-maximum-69-number) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/gurramtanvi-rgb/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gurramtanvi-rgb/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2413-smallest-even-multiple](https://github.com/gurramtanvi-rgb/DSA/tree/master/2413-smallest-even-multiple) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/gurramtanvi-rgb/DSA/tree/master/2806-account-balance-after-rounded-purchase) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/gurramtanvi-rgb/DSA/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Pigeonhole Principle
@@ -408,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/gurramtanvi-rgb/DSA/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/gurramtanvi-rgb/DSA/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gurramtanvi-rgb/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2413-smallest-even-multiple](https://github.com/gurramtanvi-rgb/DSA/tree/master/2413-smallest-even-multiple) |
 ## Newton's Method
 |  |
 | ------- |
